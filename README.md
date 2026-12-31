@@ -1,6 +1,5 @@
 (This readme is ai generated)
 <img width="2038" height="1345" alt="image" src="https://github.com/user-attachments/assets/5b359326-c893-4518-8419-4ae89e5854bd" />
-<img width="2031" height="1351" alt="image" src="https://github.com/user-attachments/assets/ef24d9cd-8673-4ac3-bbc4-12aa55a4f51f" />
 
 # VNViewer
 
@@ -10,7 +9,7 @@ recolouring the lines already on screen. Paragraphs keep accumulating on the pag
 two thirds full; the next press then clears the page and starts a fresh one with the next paragraph.
 A paragraph far longer than a page, such as a film script pasted as one continuous line, is flowed
 into page-sized paragraphs at sentence boundaries so the text never runs off the bottom of the page.
-
+<img width="2031" height="1351" alt="image" src="https://github.com/user-attachments/assets/ef24d9cd-8673-4ac3-bbc4-12aa55a4f51f" />
 ## Run
 
 Build output: `dist\VNViewer.exe` (framework-dependent single file, ~8 MB; needs the
