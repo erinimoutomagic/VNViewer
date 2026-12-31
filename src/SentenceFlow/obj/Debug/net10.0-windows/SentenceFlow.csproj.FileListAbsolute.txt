@@ -1,0 +1,12 @@
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\src\SentenceFlow\obj\Debug\net10.0-windows\SentenceFlow.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\src\SentenceFlow\obj\Debug\net10.0-windows\SentenceFlow.AssemblyInfoInputs.cache
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\src\SentenceFlow\obj\Debug\net10.0-windows\SentenceFlow.AssemblyInfo.cs
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\src\SentenceFlow\obj\Debug\net10.0-windows\SentenceFlow.csproj.CoreCompileInputs.cache
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\src\SentenceFlow\obj\Debug\net10.0-windows\SentenceFlow.genruntimeconfig.cache
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\src\SentenceFlow\bin\Debug\net10.0-windows\VNViewer.exe
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\src\SentenceFlow\bin\Debug\net10.0-windows\VNViewer.deps.json
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\src\SentenceFlow\bin\Debug\net10.0-windows\VNViewer.runtimeconfig.json
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\src\SentenceFlow\bin\Debug\net10.0-windows\VNViewer.dll
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\src\SentenceFlow\obj\Debug\net10.0-windows\VNViewer.dll
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\src\SentenceFlow\obj\Debug\net10.0-windows\refint\VNViewer.dll
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\src\SentenceFlow\obj\Debug\net10.0-windows\ref\VNViewer.dll

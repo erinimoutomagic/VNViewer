@@ -1,0 +1,14 @@
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\tests\SentenceFlow.Tests\bin\Debug\net10.0\SentenceFlow.Tests.exe
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\tests\SentenceFlow.Tests\bin\Debug\net10.0\SentenceFlow.Tests.deps.json
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\tests\SentenceFlow.Tests\bin\Debug\net10.0\SentenceFlow.Tests.runtimeconfig.json
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\tests\SentenceFlow.Tests\bin\Debug\net10.0\SentenceFlow.Tests.dll
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\tests\SentenceFlow.Tests\bin\Debug\net10.0\SentenceFlow.Tests.pdb
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\tests\SentenceFlow.Tests\obj\Debug\net10.0\SentenceFlow.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\tests\SentenceFlow.Tests\obj\Debug\net10.0\SentenceFlow.Tests.AssemblyInfoInputs.cache
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\tests\SentenceFlow.Tests\obj\Debug\net10.0\SentenceFlow.Tests.AssemblyInfo.cs
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\tests\SentenceFlow.Tests\obj\Debug\net10.0\SentenceFlow.Tests.csproj.CoreCompileInputs.cache
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\tests\SentenceFlow.Tests\obj\Debug\net10.0\SentenceFlow.Tests.dll
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\tests\SentenceFlow.Tests\obj\Debug\net10.0\refint\SentenceFlow.Tests.dll
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\tests\SentenceFlow.Tests\obj\Debug\net10.0\SentenceFlow.Tests.pdb
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\tests\SentenceFlow.Tests\obj\Debug\net10.0\SentenceFlow.Tests.genruntimeconfig.cache
+C:\Users\ErinC\Documents\Default Project\SentenceFlow\tests\SentenceFlow.Tests\obj\Debug\net10.0\ref\SentenceFlow.Tests.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "SentenceFlow.Tests/1.0.0": {
+        "runtime": {
+          "SentenceFlow.Tests.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SentenceFlow.Tests/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
