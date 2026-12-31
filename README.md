@@ -1,4 +1,3 @@
-(This readme is ai generated)
 <img width="2038" height="1345" alt="image" src="https://github.com/user-attachments/assets/5b359326-c893-4518-8419-4ae89e5854bd" />
 
 # VNViewer
